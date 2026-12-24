@@ -27,7 +27,7 @@ int main() {
      Node* previous = nullptr;
      Node* current = head;
      while (true) {
-          if (current == nullptr && previous = nullptr) {
+          if (current == nullptr && previous == nullptr) {
                cout << "Unable to delete, no more data available." << endl;
                break;
           } else {
